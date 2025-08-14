@@ -1,0 +1,5 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.MiPrimera1App" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Personaliza tu tema aquí -->
+    </style>
+</resources>

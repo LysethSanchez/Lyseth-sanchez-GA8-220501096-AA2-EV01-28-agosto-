@@ -1,0 +1,4 @@
+com.example.miprimera1app.test.app-androidTest-0 C:\Users\sebas\Downloads\MiPrimera1App_agosto 28\app\build\generated\res\resValues\androidTest\debug
+com.example.miprimera1app.test.app-mergeDebugAndroidTestResources-1 C:\Users\sebas\Downloads\MiPrimera1App_agosto 28\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.example.miprimera1app.test.app-mergeDebugAndroidTestResources-2 C:\Users\sebas\Downloads\MiPrimera1App_agosto 28\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.example.miprimera1app.test.app-debugAndroidTest-3 C:\Users\sebas\Downloads\MiPrimera1App_agosto 28\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources
